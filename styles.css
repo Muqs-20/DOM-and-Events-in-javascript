@@ -1,0 +1,75 @@
+ /* CSS Variables */
+        :root {
+            --bg-color: #f2f5f9;
+            --container-bg: #ffffff;
+            --heading-color: #06720f;
+            --text-color: #444;
+            --border-color: #cccccc;
+            --btn-bg: #4caf50;
+            --btn-text: #fff;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: var(--bg-color);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .container {
+            width: 400px;
+            background: var(--container-bg);
+            padding: 50px;
+            border-radius: 10px;
+            box-shadow: 0px 0px 12px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: var(--heading-color);
+            text-align: center;
+            margin-bottom: 20px;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        label {
+            color: var(--text-color);
+            font-size: 16px;
+            margin-bottom: 8px;
+            display: block;
+            font-weight: 600;
+        }
+
+        input {
+            width: 93%;
+            padding: 12px;
+            margin: 6px 0 15px 0;
+            border: 1px solid var(--border-color);
+            border-radius: 5px;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background: var(--btn-bg);
+            color: var(--btn-text);
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            opacity: 0.9;
+        }
+
+        #output {
+            margin-top: 20px;
+            background: #f8f8f8;
+            border: 1px solid var(--border-color);
+            padding: 12px;
+            border-radius: 5px;
+        }

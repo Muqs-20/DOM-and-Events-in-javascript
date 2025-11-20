@@ -3,9 +3,48 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Events and DOM</title>
+    <title>Form + DOM + Events</title>
+
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    
+
+    <div class="container">
+        <h2>DOM and Event Functions</h2>
+
+        <label for="name">Name:</label>
+        <input type="text" id="name">
+
+        <label for="email">Email:</label>
+        <input type="email" id="email">
+
+        <label for="age">Age:</label>
+        <input type="number" id="age">
+
+        <button id="saveBtn">Save</button>
+
+        <div id="output"></div>
+    </div>
+
+
+    <script>
+        // Event Listener (Button Click)
+        document.getElementById("saveBtn").addEventListener("click", function() {
+
+            // DOM: get values
+            let userName = document.getElementById("name").value;
+            let userEmail = document.getElementById("email").value;
+            let userAge = document.getElementById("age").value;
+
+            // Print in page using DOM
+            document.getElementById("output").innerHTML = `
+                <strong>Saved Data:</strong><br>
+                Name: ${userName} <br>
+                Email: ${userEmail} <br>
+                Age: ${userAge}
+            `;
+        });
+    </script>
+
 </body>
 </html>
